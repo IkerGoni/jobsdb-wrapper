@@ -343,7 +343,7 @@ class TestModelIdentity:
 
     def test_web_url_uses_correct_host_per_market(self):
         j = JobSummary(id="999", title="T", market="sg")
-        assert j.web_url == "https://sg.jobstreet.com/sg/job/999"
+        assert j.web_url == "https://sg.jobstreet.com/job/999"
         j2 = JobSummary(id="999", title="T", market="th")
         assert j2.web_url == "https://th.jobsdb.com/th/job/999"
 

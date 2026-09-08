@@ -138,7 +138,10 @@ class JobSummary:
     @property
     def web_url(self) -> str:
         host = MARKET_HOSTS.get(self.market, MARKET_HOSTS["th"])
-        return f"https://{host}/{self.market}/job/{self.id}"
+        market = (self.market or "th").lower()
+        if market == "th":
+            return f"https://{host}/th/job/{self.id}"
+        return f"https://{host}/job/{self.id}"
 
     @classmethod
     def from_graphql(cls, j: dict[str, Any], market: str = "th") -> JobSummary:
