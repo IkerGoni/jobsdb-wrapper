@@ -31,7 +31,7 @@
 ## Quick Start
 
 ```bash
-pip install jobsdb-wrapper
+pip install git+https://github.com/IkerGoni/jobsdb-wrapper.git
 ```
 
 ### Python API

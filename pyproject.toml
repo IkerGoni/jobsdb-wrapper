@@ -44,14 +44,14 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/igoni/jobsdb-wrapper"
-Repository = "https://github.com/igoni/jobsdb-wrapper"
-Changelog = "https://github.com/igoni/jobsdb-wrapper/blob/main/CHANGELOG.md"
-Issues = "https://github.com/igoni/jobsdb-wrapper/issues"
-CI = "https://github.com/igoni/jobsdb-wrapper/actions"
-Security = "https://github.com/igoni/jobsdb-wrapper/blob/main/SECURITY.md"
-Terms = "https://github.com/igoni/jobsdb-wrapper/blob/main/TERMS_OF_USE.md"
-Code_of_Conduct = "https://github.com/igoni/jobsdb-wrapper/blob/main/CODE_OF_CONDUCT.md"
+Homepage = "https://github.com/IkerGoni/jobsdb-wrapper"
+Repository = "https://github.com/IkerGoni/jobsdb-wrapper"
+Changelog = "https://github.com/IkerGoni/jobsdb-wrapper/blob/main/CHANGELOG.md"
+Issues = "https://github.com/IkerGoni/jobsdb-wrapper/issues"
+CI = "https://github.com/IkerGoni/jobsdb-wrapper/actions"
+Security = "https://github.com/IkerGoni/jobsdb-wrapper/blob/main/SECURITY.md"
+Terms = "https://github.com/IkerGoni/jobsdb-wrapper/blob/main/TERMS_OF_USE.md"
+Code_of_Conduct = "https://github.com/IkerGoni/jobsdb-wrapper/blob/main/CODE_OF_CONDUCT.md"
 
 [project.scripts]
 jobsdb = "jobsdb_wrapper.cli:main"

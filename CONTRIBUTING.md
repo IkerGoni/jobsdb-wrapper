@@ -6,7 +6,7 @@ Thank you for your interest in contributing!
 
 ```bash
 # Clone the repo
-git clone https://github.com/igoni/jobsdb-wrapper.git
+git clone https://github.com/IkerGoni/jobsdb-wrapper.git
 cd jobsdb-wrapper
 
 # Create virtual environment

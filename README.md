@@ -105,7 +105,7 @@ The result is a small adapter around a deliberately unstable dependency.
 Install:
 
 ```bash
-pip install jobsdb-wrapper
+pip install git+https://github.com/IkerGoni/jobsdb-wrapper.git
 ```
 
 Search:
@@ -619,7 +619,7 @@ with JobsDBClient() as client:
 Requires Python 3.10+.
 
 ```bash
-pip install jobsdb-wrapper
+pip install git+https://github.com/IkerGoni/jobsdb-wrapper.git
 ```
 
 From source:
